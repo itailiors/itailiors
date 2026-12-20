@@ -31,7 +31,7 @@ claude plugin install donewell --marketplace itailiors/donewell
 
 |  |  |  |
 |---|---|---|
-| **The Woodshed** | learn to reharmonize jazz | [app](https://itailiors.github.io/reharm-lab/) · [code](https://github.com/itailiors/reharm-lab) |
+| **Reharm Lab** | learn to reharmonize jazz | [app](https://itailiors.github.io/reharm-lab/) · [code](https://github.com/itailiors/reharm-lab) |
 | **HeatReel** | skip to the parts everyone rewatches | [chrome store](https://chromewebstore.google.com/detail/pljkjcipfkonmhnhfkfjbhjjkbhpfihf) · [code](https://github.com/itailiors/heatreel) |
 | **Idea5** | five minutes a day, one idea | [code](https://github.com/itailiors/Idea5) |
 | **PsychoScanner** | grade a psychometric test in seconds | [page](https://itailiors.github.io/portfolio-hub/products/psychoscanner/) |
@@ -40,7 +40,7 @@ claude plugin install donewell --marketplace itailiors/donewell
 
 ### daily puzzles
 
-[Reharm Daily](https://itailiors.github.io/reharm-daily/) · [Reharm](https://github.com/itailiors/reharm) · [Stepwise](https://github.com/itailiors/stepwise)
+[Reharm Daily](https://itailiors.github.io/reharm-daily/) (one sheet for all of them) · [Reharm](https://itailiors.github.io/reharm/) · [Stepwise](https://itailiors.github.io/stepwise/) · [Mend](https://itailiors.github.io/mend/) · [Chord Trench](https://itailiors.github.io/chord-trench/) · [Walk](https://itailiors.github.io/walk/) · [Sub Sheet](https://itailiors.github.io/subsheet/)
 
 <br/>
 
