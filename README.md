@@ -17,6 +17,16 @@ Jazz tools, browser extensions, mobile apps, games.
 
 </div>
 
+### start here: DoneWell
+
+**[DoneWell](https://github.com/itailiors/donewell)**: Claude Code that doesn't say "done" until it has checked. A short brief before edits, proof before "done", handoffs for long sessions. Free, open source, 2-minute install:
+
+```
+claude plugin install donewell --marketplace itailiors/donewell
+```
+
+[Setup steps and demo](https://github.com/itailiors/donewell#installation-2-minute-setup)
+
 ### products
 
 |  |  |  |
